@@ -2,4 +2,8 @@
 
 ### This week (15/02/21) I was working on getting the player moving and setting up the main camera so it follows the player around. I also set up a sample scene to test the player movement. I noticed that the player was walking through obstacles on the screen so I had to look up how to stop this. I resolved this issue by adding colliders to the players, the trees and rocks.
 
+### This week (22/02/21) we ran into difficulty when my partner Darragh tried pushing the changes he made up to github. He was working on the first person functionality and how to get the player to shoot.
+
+### This week (8/03/21) I created a gun model and added a first person view to the player and gave the player 360 rotation and movement. I fixed the issue of reverse rotation by adding a minus on front of cameraRotation in the PlayerMotor script. I am currently working on installing the multiplayer HLAPI for networking in the game. I have also prefabbed the player I created.
+
 
