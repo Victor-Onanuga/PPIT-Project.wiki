@@ -7,3 +7,5 @@
 ### This week (8/03/21) I created a gun model and added a first person view to the player and gave the player 360 rotation and movement. I fixed the issue of reverse rotation by adding a minus on front of cameraRotation in the PlayerMotor script. I am currently working on installing the multiplayer HLAPI for networking in the game. I have also prefabbed the player I created.
 
 ### This week (15/03/21) I was working on the physics behind getting the player to fly and I also added a camera lock to stop the player from look to far up or down.
+
+### This week (28/03/21) I created a class for shooting and weapons, I changed the project settings so the player shoots on click instead of with left ctrl. I created layers for local and remote player and gave the players a unique identifier so we can keep track of what players have been hit/taken damage.
