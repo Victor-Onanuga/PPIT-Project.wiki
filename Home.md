@@ -8,6 +8,6 @@
 
 ### This week (15/03/21) I was working on the physics behind getting the player to fly and I also added a camera lock to stop the player from look to far up or down.
 
-### This week (28/03/21) I created a class for shooting and weapons, I changed the project settings so the player shoots on click instead of with left ctrl. I created layers for local and remote player and gave the players a unique identifier so we can keep track of what players have been hit/taken damage.
+### This week (28/03/21) I created a class for shooting and weapons, I changed the project settings so the player shoots on click instead of with left ctrl. I created layers for local and remote player and gave the players a unique identifier so we can keep track of what players have been hit/taken damage. I have also created and customized a player model and I am currently trying to get a particle system to work for the thrusters
 
 ### This week (04/04/21) I created a game manager taking in the players network ID and transforming it into a player ID. I also worked on setting up a system for applying damage to th players when they are shot.I have also worked on making the player respawn a few seconds after he has died.
