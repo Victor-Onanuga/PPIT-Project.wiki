@@ -10,4 +10,4 @@
 
 ### This week (28/03/21) I created a class for shooting and weapons, I changed the project settings so the player shoots on click instead of with left ctrl. I created layers for local and remote player and gave the players a unique identifier so we can keep track of what players have been hit/taken damage.
 
-### This week (04/04/21) I created a game manager taking in the players network ID and transforming it into a player ID. I also worked on setting up a system for applying damage to th players when they are shot.
+### This week (04/04/21) I created a game manager taking in the players network ID and transforming it into a player ID. I also worked on setting up a system for applying damage to th players when they are shot.I have also worked on making the player respawn a few seconds after he has died.
