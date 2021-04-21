@@ -25,4 +25,6 @@
 
 ### Today (20/04/2021)(Victor) I worked on was the player death effect. I used one of the explosion particle systems I installed earlier in the project for this . I then added a for loop that would disable the player components when they die and enable them again once they respawn. I also worked on enabling the scene camera once the player camera was destroyed upon death and disabling the player UI. I ran into issues disabling the UI and eventually after a few hours I realised I had to disable the player UI in the inspector for it to work because prior to this I would destroy the player but the UI elements would still remain on the screen was very frustrating to discover all I had to do was untick a box. Last thing I did was create a respawn effect which personally is my favourite out of all the effects I have made so far.
 
+### Today (21/04/2021)(Victor) I was looking up how to fix some bugs that came up in my game such as when a player dies and respawns the effect happens on both players when it should only happen on the player respawning. I fixed this by separating some methods in my player script and by initialising all existing players on the client using an rpc.
+
 
