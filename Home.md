@@ -44,3 +44,6 @@
 
 ## Joining a Game and Disconnecting
 ### Today (22/04/2021)(Victor) I started working on the UI for joining the game, I set up the scroll view so the player could pick out of the different rooms available. I was thinking of adding the join game script to the network manager but then realized I would only need to join a game at the start so I created an empty object and added the script to it and started working away on it. Setting up the networking for this game has by far been the hardest thing to do I ran into problems with my project ID saying the link to the project wasn't working and had to undo a lot of changes and start again. My temporary fix was disabling the join game UI I had just created and using the default UI in the network manager. I then worked on making sure the player can disconnect properly from each game, I started by creating a UI for the pause screen by adding a pause button and creating a pause menu script that would disable all the player functionality while the game is paused . This works but the onClick function doesn't work when the button is pressed.
+
+##Menu UI:
+#Today 05/05/21 Menu Functions for level selection were implemented that show a screenshot of each of the level so the user can see each level and play a desired one.
